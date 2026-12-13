@@ -27,6 +27,7 @@ Aryan Doke (AryanDoke13) Aspiring software developer with hands-on skills in Jav
 
 4.	Static Assets – Image-based splash page
 
+Author GitHub:
 **Aryan Doke**
 
 GitHub: [@AryanDoke13](https://github.com/AryanDoke13)
