@@ -26,3 +26,7 @@ Aryan Doke (AryanDoke13) Aspiring software developer with hands-on skills in Jav
 3.	JavaScript (Vanilla JS) – Interactivity and logic
 
 4.	Static Assets – Image-based splash page
+
+**Aryan Doke**
+
+GitHub: [@AryanDoke13](https://github.com/AryanDoke13)
